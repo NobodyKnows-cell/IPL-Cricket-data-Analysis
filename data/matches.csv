@@ -1,0 +1,11 @@
+id,season,city,date,team1,team2,toss_winner,toss_decision,winner,venue,result
+1,2022,Mumbai,2022-03-26,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,Kolkata Knight Riders,Wankhede Stadium,normal
+2,2022,Mumbai,2022-03-27,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,Delhi Capitals,Brabourne Stadium,normal
+3,2022,Pune,2022-03-28,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,Punjab Kings,Maharashtra Cricket Association Stadium,normal
+4,2022,Mumbai,2022-03-29,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,field,Gujarat Titans,Wankhede Stadium,normal
+5,2022,Mumbai,2022-03-30,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,MCA Stadium,normal
+6,2023,Ahmedabad,2023-03-31,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Gujarat Titans,Narendra Modi Stadium,normal
+7,2023,Chennai,2023-04-03,Chennai Super Kings,Lucknow Super Giants,Chennai Super Kings,bat,Chennai Super Kings,M. A. Chidambaram Stadium,normal
+8,2023,Bengaluru,2023-04-10,Royal Challengers Bangalore,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,M. Chinnaswamy Stadium,normal
+9,2023,Jaipur,2023-04-19,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,field,Lucknow Super Giants,Sawai Mansingh Stadium,normal
+10,2023,Hyderabad,2023-04-24,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,Rajiv Gandhi International Stadium,normal

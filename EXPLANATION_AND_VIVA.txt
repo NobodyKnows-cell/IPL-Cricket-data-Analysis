@@ -1,0 +1,23 @@
+IPL CRICKET DATA ANALYSIS — QUICK EXPLANATION
+
+1. pandas.read_csv(): reads CSV datasets into DataFrames.
+2. drop_duplicates(): avoids counting the same match more than once.
+3. dropna(): removes rows missing key player information.
+4. groupby('winner').size()/value_counts(): counts team victories.
+5. groupby('batter')['batsman_runs'].sum(): totals each batter's runs.
+6. groupby('bowler')['is_wicket'].sum(): counts wicket-marked deliveries per bowler.
+7. Matplotlib bar charts: make the summaries easier to compare.
+
+Viva questions:
+Q1. What is data analytics?
+A. The process of inspecting and summarizing data to find useful information.
+Q2. Why is Pandas used?
+A. It provides DataFrames and functions to read, clean, group and analyze tabular data.
+Q3. What is groupby()?
+A. It groups rows by a category so calculations can be performed for each group.
+Q4. What is Matplotlib?
+A. A Python library used to create charts and plots.
+Q5. What is a CSV file?
+A. A plain-text file that stores tabular data separated by commas.
+Q6. What is the limitation of this project?
+A. The included data is only a small demonstration sample, and the simple wicket count is not a complete official bowling-wicket calculation.
